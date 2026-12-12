@@ -1,0 +1,79 @@
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 85px; }
+body {
+  margin: 0; color: #252525; background: #f5f6f7;
+  font-family: Arial, Helvetica, sans-serif; font-size: 16px; line-height: 1.75;
+}
+.site-header { background: #fff; border-bottom: 1px solid #dedede; }
+.header-inner {
+  max-width: 1120px; min-height: 68px; margin: 0 auto; padding: 0 24px;
+  display: flex; align-items: center; justify-content: space-between; gap: 24px;
+}
+.site-title {
+  color: #202b3c; font-family: Georgia, 'Times New Roman', serif;
+  font-size: 20px; font-weight: bold; text-decoration: none;
+}
+nav { display: flex; flex-wrap: wrap; gap: 18px; }
+nav a { color: #555; font-size: 13px; text-decoration: none; }
+nav a:hover { color: #1769aa; text-decoration: underline; }
+.container { max-width: 900px; margin: 28px auto 60px; padding: 0 24px; }
+article { padding: 42px 58px 55px; background: #fff; border: 1px solid #e5e5e5; border-radius: 4px; }
+.article-header { text-align: center; border-bottom: 1px solid #e7e7e7; padding-bottom: 24px; margin-bottom: 28px; }
+.category { margin: 0 0 8px; color: #2876a8; font-size: 11px; font-weight: bold; letter-spacing: 1.4px; text-transform: uppercase; }
+h1, h2, h3 { color: #202b3c; font-family: Georgia, 'Times New Roman', serif; line-height: 1.3; }
+h1 { margin: 0 0 13px; font-size: clamp(30px, 5vw, 42px); }
+.lead { max-width: 700px; margin: 0 auto 13px; color: #555; font-size: 17px; line-height: 1.6; }
+.article-meta { color: #888; font-size: 12px; }
+section { margin-top: 38px; }
+section h2 { margin: 0 0 15px; padding-bottom: 8px; border-bottom: 1px solid #e5e5e5; font-size: 25px; }
+section h3 { margin: 25px 0 8px; font-size: 19px; }
+p { margin: 0 0 15px; }
+ul, ol { padding-left: 25px; margin: 10px 0 18px; }
+li { padding-left: 4px; margin-bottom: 7px; }
+figure { margin: 24px auto; text-align: center; }
+figure img { display: block; width: 100%; max-width: 560px; height: auto; margin: 0 auto; border-radius: 8px; }
+figcaption { margin-top: 9px; color: #777; font-size: 12px; }
+.note { margin: 20px 0; padding: 14px 17px; border-left: 4px solid #3983b8; background: #f0f6fa; font-size: 14px; }
+.note.warning { border-left-color: #c18b36; background: #fbf7ef; }
+.note strong { color: #234e6d; }
+.code-example {
+  overflow-x: auto; margin: 16px 0; padding: 16px 18px; border: 1px solid #e2e6e9;
+  border-radius: 5px; background: #f7f8fa; color: #26384b;
+  font-family: Consolas, 'Courier New', monospace; font-size: 14px; line-height: 1.65;
+  white-space: pre-wrap;
+}
+.table-wrap { overflow-x: auto; margin: 20px 0; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { padding: 11px 13px; border: 1px solid #dcdcdc; text-align: left; vertical-align: top; }
+th { background: #f0f3f6; color: #26384b; }
+tbody tr:nth-child(even) { background: #fafafa; }
+.card-list { margin: 20px 0; border-top: 1px solid #e6e6e6; }
+.card-item { padding: 15px 0 8px; border-bottom: 1px solid #e6e6e6; }
+.card-item h3 { margin: 0 0 5px; font-family: Arial, Helvetica, sans-serif; font-size: 16px; }
+.card-item p { margin-bottom: 8px; color: #555; }
+.conclusion { padding: 20px 22px; background: #f5f7f9; border: 1px solid #e2e6e9; }
+.conclusion h2 { border: 0; padding: 0; margin-bottom: 8px; }
+.conclusion p { margin: 0; }
+.references a { color: #1769aa; text-decoration: none; }
+.references a:hover { text-decoration: underline; }
+.site-footer { background: #202b3c; color: #fff; }
+.footer-inner {
+  max-width: 1120px; min-height: 75px; margin: 0 auto; padding: 18px 24px;
+  display: flex; align-items: center; justify-content: space-between; gap: 15px;
+}
+.footer-left { display: flex; flex-direction: column; align-items: flex-start; }
+.footer-inner strong { font-family: Georgia, 'Times New Roman', serif; font-size: 15px; }
+.footer-inner span { color: #c5ced8; font-size: 12px; }
+@media (max-width: 700px) {
+  .header-inner { align-items: flex-start; flex-direction: column; padding-top: 15px; padding-bottom: 14px; gap: 10px; }
+  nav { gap: 10px 17px; }
+  nav a { font-size: 12px; }
+  .container { margin-top: 18px; padding: 0 12px; }
+  article { padding: 28px 22px 38px; }
+  .lead { font-size: 15px; }
+  section h2 { font-size: 22px; }
+  section h3 { font-size: 17px; }
+  body { font-size: 15px; }
+  .footer-inner { align-items: flex-start; flex-direction: column; justify-content: center; }
+}

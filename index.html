@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pemanfaatan Pengetahuan Teori Bahasa Formal dan Automata</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="site-title" href="#beranda">Teori Bahasa Formal dan Automata</a>
+    <nav aria-label="Navigasi utama">
+      <a href="#pengantar">Pengantar</a><a href="#compiler">Compiler</a>
+      <a href="#search">Pencarian</a><a href="#software">Software</a><a href="#kesimpulan">Kesimpulan</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container" id="beranda">
+<article>
+  <header class="article-header">
+    <p class="category">Penerapan Ilmu Komputer</p>
+    <h1>Pemanfaatan Pengetahuan Teori Bahasa Formal dan Automata</h1>
+    <p class="lead">Melihat bagaimana konsep bahasa formal, grammar, dan automata digunakan untuk membantu komputer memproses bahasa serta mengenali pola.</p>
+    <div class="article-meta">Materi Pembelajaran</div>
+  </header>
+
+  <section id="pengantar">
+    <h2>1. Pengantar</h2>
+    <p>Teori Bahasa Formal dan Automata merupakan salah satu dasar ilmu komputer yang mempelajari bahasa, aturan pembentukan string, serta model mesin abstrak yang memproses simbol.</p>
+    <p>Walaupun sebagian konsepnya bersifat matematis dan teoretis, penerapannya dapat ditemukan dalam berbagai teknologi yang digunakan sehari-hari. Contohnya adalah compiler, validasi input, pencarian pola teks, dan pengolahan bahasa.</p>
+    <p>Pengetahuan ini membantu pengembang memahami bagaimana komputer membaca masukan, memeriksa apakah masukan sesuai aturan, dan menentukan proses yang harus dilakukan selanjutnya.</p>
+  </section>
+
+  <section id="compiler">
+    <h2>2. Pengembangan Compiler dan Interpreter</h2>
+    <p>Salah satu pemanfaatan paling dekat dari teori bahasa formal adalah dalam pengembangan compiler dan interpreter.</p>
+    <p>Compiler menerjemahkan kode sumber ke bentuk lain, sedangkan interpreter menjalankan instruksi program melalui proses interpretasi. Keduanya perlu memahami struktur kode yang ditulis programmer.</p>
+    <h3>Bagaimana teori ini digunakan?</h3>
+    <ul>
+      <li><strong>Lexical analysis:</strong> konsep bahasa reguler dan finite automata membantu mengenali token seperti kata kunci, identifier, angka, dan operator.</li>
+      <li><strong>Syntax analysis:</strong> grammar, termasuk Context-Free Grammar, digunakan untuk menjelaskan struktur program dan membantu parser memeriksa susunannya.</li>
+      <li><strong>Error detection:</strong> aturan bahasa membantu menemukan kesalahan sintaks, misalnya tanda kurung yang tidak berpasangan atau susunan ekspresi yang tidak valid.</li>
+    </ul>
+    <div class="code-example">Contoh:
+total = angka1 + angka2;
+
+Token yang dapat dikenali:
+identifier | operator | identifier | operator | identifier</div>
+    <p>Dengan demikian, teori bahasa formal membantu komputer memahami struktur kode sebelum kode tersebut diproses lebih lanjut.</p>
+  </section>
+
+  <section id="search">
+    <h2>3. Pencarian dan Pencocokan Pola Teks</h2>
+    <p>Konsep automata dan bahasa reguler juga dimanfaatkan dalam pencarian serta pencocokan pola teks.</p>
+    <p>Salah satu contohnya adalah <em>regular expression</em> atau regex. Regex digunakan untuk mendefinisikan pola tertentu, kemudian sistem memeriksa apakah teks sesuai dengan pola tersebut.</p>
+    <h3>Contoh pemanfaatan</h3>
+    <ul>
+      <li>Mencari kata atau pola tertentu di dalam dokumen.</li>
+      <li>Memeriksa format kode pos atau nomor tertentu.</li>
+      <li>Mencari pola teks dalam fitur pencarian editor kode.</li>
+      <li>Melakukan penyaringan teks berdasarkan aturan yang ditentukan.</li>
+    </ul>
+    <div class="code-example">Contoh pola sederhana:
+^[0-9]{4}$
+
+Makna:
+Mencocokkan teks yang terdiri dari tepat
+empat digit angka.</div>
+    <p>Finite automata dapat digunakan sebagai model untuk memahami bagaimana pola-pola reguler dikenali melalui perpindahan state.</p>
+  </section>
+
+  <section id="software">
+    <h2>4. Validasi Input dan Pengolahan Bahasa</h2>
+    <p>Teori bahasa formal juga bermanfaat ketika sebuah aplikasi perlu memastikan bahwa masukan pengguna mengikuti format atau struktur tertentu.</p>
+    <h3>Validasi input</h3>
+    <p>Misalnya, sebuah aplikasi meminta pengguna memasukkan kode dengan format tertentu. Sistem dapat memeriksa apakah input tersebut sesuai dengan pola yang telah ditetapkan. Jika tidak sesuai, aplikasi dapat menampilkan pesan kesalahan.</p>
+    <h3>Pengolahan bahasa dan struktur perintah</h3>
+    <p>Dalam aplikasi yang menerima perintah berbentuk teks, aturan grammar dapat membantu menjelaskan susunan perintah yang diperbolehkan. Parser kemudian memeriksa struktur masukan sebelum sistem memproses maksud perintah tersebut.</p>
+    <h3>Contoh sederhana</h3>
+    <div class="code-example">Perintah yang diizinkan:
+"PUTAR KANAN"
+"PUTAR KIRI"
+
+Input:
+"PUTAR KANAN"  → sesuai aturan
+"KANAN PUTAR"  → tidak sesuai aturan</div>
+    <p>Contoh tersebut menggambarkan bagaimana aturan formal dapat digunakan untuk membatasi bentuk perintah yang diterima suatu sistem.</p>
+  </section>
+
+  <section id="automata">
+    <h2>5. Peran Automata dalam Sistem Komputasi</h2>
+    <p>Automata menyediakan model sederhana untuk menggambarkan sistem yang memiliki sejumlah keadaan atau <em>state</em> dan berpindah keadaan berdasarkan masukan.</p>
+    <ul>
+      <li><strong>Finite Automata:</strong> dapat digunakan untuk memodelkan pengenalan pola reguler dan proses yang memiliki sejumlah state terbatas.</li>
+      <li><strong>Pushdown Automata:</strong> menjadi model teoretis untuk bahasa bebas konteks dan membantu memahami struktur bersarang.</li>
+      <li><strong>Turing Machine:</strong> digunakan untuk mempelajari model komputasi umum serta batas kemampuan penyelesaian masalah secara algoritmis.</li>
+    </ul>
+    <p>Ketiga model tersebut memiliki kemampuan yang berbeda. Pemilihan model bergantung pada jenis bahasa atau proses yang ingin dijelaskan.</p>
+  </section>
+
+  <section id="kesimpulan" class="conclusion">
+    <h2>Kesimpulan</h2>
+    <p>Teori Bahasa Formal dan Automata bukan hanya materi abstrak, tetapi juga memiliki manfaat dalam pengembangan teknologi informasi. Konsepnya digunakan dalam compiler, pencocokan pola, validasi input, pengolahan perintah, dan pemodelan sistem komputasi. Dengan memahami teori ini, kita dapat merancang sistem yang lebih terstruktur dan memahami bagaimana komputer memproses berbagai bentuk masukan.</p>
+  </section>
+
+  <section class="references">
+    <h2>Referensi</h2>
+    <ul>
+      <li><a href="https://en.wikipedia.org/wiki/Formal_language" target="_blank" rel="noopener noreferrer">Formal Language — pengantar bahasa formal</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Finite-state_machine" target="_blank" rel="noopener noreferrer">Finite-State Machine — model automata</a></li>
+      <li><a href="https://www.cs.cornell.edu/courses/cs4120/2022sp/notes/" target="_blank" rel="noopener noreferrer">Cornell University — Compiler Construction Notes</a></li>
+      <li><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions" target="_blank" rel="noopener noreferrer">MDN — Regular Expressions</a></li>
+    </ul>
+  </section>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-left"><strong>Universitas Hasanuddin</strong><strong>Departemen Teknik Informatika</strong></div>
+    <span>Teori Bahasa dan Automata</span>
+  </div>
+</footer>
+</body>
+</html>
